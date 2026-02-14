@@ -1,0 +1,29 @@
+1002|Pen|1|200|Stationery
+1001|Notebook|2.5|100|Stationery
+1019|Hand Sanitizer|2.99|150|Health
+1028|Toothpaste|3.49|110|Personal Care
+1017|LED Bulb|3.49|200|Home
+1005|Milk|3.99|50|Dairy
+1026|Glue Sticks|4.99|140|Office
+1013|Paper Ream|5.49|300|Office
+1008|USB Cable|6.49|150|Accessories
+1027|Shampoo|6.99|70|Personal Care
+1014|Stapler|7.99|60|Office
+1021|HDMI Cable|8.99|120|Accessories
+1025|Whiteboard Markers|9.49|85|Office
+1029|Trash Bags|10.99|65|Home
+1018|Extension Cord|11.99|55|Home
+1015|Water Bottle|12|80|Kitchen
+1006|Rice|12.99|100|Grains
+1016|Coffee Beans|14.99|40|Grocery
+1011|Mouse|19.99|90|Accessories
+1020|First Aid Kit|24.99|18|Health
+1010|Keyboard|29.99|75|Accessories
+1024|Office Chair Mat|34.99|28|Furniture
+1023|Router|59.99|16|Electronics
+1022|External HDD|79.99|22|Electronics
+1012|Printer|129.99|12|Electronics
+1007|Desk Chair|149.99|20|Furniture
+1009|Monitor|189.99|25|Electronics
+1004|Smartphone|699.99|15|Electronics
+1003|Laptop|999.99|10|Electronics

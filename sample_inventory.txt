@@ -1,0 +1,10 @@
+1001|Laptop Dell XPS|899.99|15|Electronics
+1002|Wireless Mouse|25.50|50|Electronics
+1003|Notebook A4|2.99|200|Stationery
+1004|Blue Pen|0.99|500|Stationery
+1005|Organic Milk|3.99|30|Groceries
+1006|Whole Wheat Bread|4.50|25|Groceries
+1007|Samsung Galaxy S24|799.99|20|Electronics
+1008|Office Chair|199.99|10|Furniture
+1009|Desk Lamp|35.00|30|Furniture
+1010|Rice 5kg|12.99|100|Groceries
